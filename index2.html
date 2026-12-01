@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Ordinary | Clinical Formulations with Integrity</title>
+<meta name="description" content="An independent educational storefront concept inspired by The Ordinary US website, with product catalogue, routine builder and working demo cart.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#151515;--muted:#777;--line:#deded9;--paper:#fff;--soft:#f4f4f1;--max:1320px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;color:var(--ink);font:14px/1.55 "DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,select{font:inherit;cursor:pointer}.announcement{background:#111;color:#fff;text-align:center;padding:8px 12px;font-size:10px;letter-spacing:1.6px;text-transform:uppercase}
+header{height:74px;position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(calc((100vw - var(--max))/2),5%);gap:25px}
+.logo{font:800 27px/1 Manrope;letter-spacing:-1.8px;white-space:nowrap}.logo span{display:block;font:500 9px/1.5 "DM Sans";letter-spacing:2px;margin-top:5px}
+nav{display:flex;align-items:center;gap:27px;font-size:11px;text-transform:uppercase;letter-spacing:1px}nav a:hover{text-decoration:underline;text-underline-offset:6px}.cartnav{border:1px solid #111;padding:9px 13px}
+.wrap{max-width:var(--max);margin:auto;padding:0 5%}.hero{min-height:560px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;padding:60px 0 75px}
+.eyebrow{font-size:10px;text-transform:uppercase;letter-spacing:2.2px;color:#777;margin-bottom:17px}
+h1{font:500 clamp(48px,6vw,82px)/.98 Manrope;letter-spacing:-4.7px;margin:0 0 23px}h1 strong{font-weight:800}.hero p{max-width:500px;color:#5e5e5e;font-size:16px;margin:0 0 27px}
+.btn{border:1px solid #111;background:#111;color:white;padding:13px 21px;display:inline-flex;justify-content:center;align-items:center;font-size:10px;text-transform:uppercase;letter-spacing:1.3px;transition:.2s}.btn:hover{background:white;color:#111}.btn.outline{background:transparent;color:#111}.btn.outline:hover{background:#111;color:white}
+.heroimage{height:430px;background:#f1f1ee;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.heroimage:before,.heroimage:after{content:"";position:absolute;border:1px solid #d8d8d2;border-radius:50%;width:360px;height:360px}.heroimage:after{width:470px;height:470px}
+.bottles{display:flex;align-items:flex-end;gap:22px;z-index:1}.bottle{position:relative;width:104px;height:215px;background:linear-gradient(90deg,#e0e0dc,#fff 40%,#e5e5e1);border:1px solid #c9c9c4;border-radius:9px 9px 5px 5px;box-shadow:12px 15px 22px #00000012}.bottle:before{content:"";position:absolute;width:48px;height:48px;top:-48px;left:27px;background:linear-gradient(90deg,#ddd,#fff,#ddd);border:1px solid #c9c9c4;border-radius:5px 5px 0 0}.bottle:after{content:"THE ORDINARY";position:absolute;top:86px;left:7px;right:7px;background:#fff;border-top:5px solid #aaa;text-align:center;font:800 9px/34px Manrope}.bottle:nth-child(2){height:245px;width:112px}.bottle:nth-child(3){height:180px;width:135px;border-radius:8px 8px 17px 17px}.bottle:nth-child(3):before{height:20px;top:-20px;left:0;width:100%}
+.heroimage small{position:absolute;bottom:18px;left:20px;z-index:2;color:#777;font-size:9px;letter-spacing:2px;text-transform:uppercase}
+section{padding:76px 0;border-top:1px solid var(--line)}.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:34px}.sectionhead h2,.builder h2{font:500 clamp(34px,4vw,52px)/1.05 Manrope;letter-spacing:-2.3px;margin:0}.sectionhead p{max-width:460px;color:#777;margin:0;font-size:13px}
+.filters{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:24px}.filterleft{display:flex;gap:8px;flex-wrap:wrap}.filter{background:#fff;border:1px solid #d5d5d0;padding:8px 12px;font-size:10px;text-transform:uppercase;letter-spacing:.8px}.filter.active,.filter:hover{background:#111;color:#fff;border-color:#111}.search{border:1px solid #ccc;padding:10px 13px;min-width:220px;font:12px "DM Sans"}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}.card{border:1px solid #e1e1dc;display:flex;flex-direction:column;min-width:0}.productimage{height:260px;background:#f4f4f1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.productimage:before{content:"";position:absolute;width:205px;height:205px;border:1px solid #e1e1dc;border-radius:50%}.pack{position:relative;z-index:1;width:94px;height:174px;border:1px solid #c9c9c3;border-radius:10px 10px 5px 5px;background:linear-gradient(90deg,#deded9,#fff 42%,#e4e4df);box-shadow:9px 13px 20px #00000015}.pack:before{content:"";position:absolute;top:-40px;left:24px;width:44px;height:40px;background:linear-gradient(90deg,#ddd,#fff,#ddd);border:1px solid #c9c9c3;border-radius:5px 5px 0 0}.pack:after{content:"THE ORDINARY";position:absolute;left:7px;right:7px;top:65px;background:#fff;border-top:5px solid #aaa;text-align:center;font:800 8px/30px Manrope}.pack.tube{width:124px;height:150px;border-radius:10px 10px 18px 18px;transform:skewY(-2deg)}.pack.tube:before{top:auto;bottom:-18px;left:0;width:100%;height:18px;border-radius:0 0 5px 5px}.pack.jar{width:136px;height:112px;border-radius:12px 12px 20px 20px}.pack.jar:before{top:-18px;left:-1px;width:136px;height:18px;border-radius:5px 5px 0 0}
+.cardbody{padding:17px;display:flex;flex-direction:column;flex:1}.step{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:#777;margin-bottom:8px}.card h3{font:600 16px/1.25 Manrope;letter-spacing:-.3px;margin:0 0 9px}.card p{font-size:11px;color:#777;margin:0 0 12px;min-height:50px}.meta{font-size:10px;color:#777;margin-bottom:14px}.price{font:700 15px Manrope;margin-top:auto;margin-bottom:12px}.actions{display:flex;gap:7px}.actions button,.actions a{flex:1;text-align:center;padding:10px 5px;font-size:9px;letter-spacing:.8px;text-transform:uppercase;border:1px solid #111;background:#fff;color:#111}.actions .add{background:#111;color:#fff}.actions button:hover,.actions a:hover{background:#555;color:#fff}
+.builder{background:#f3f3f0;padding:55px 6%}.builder p.intro{color:#6f6f6a;max-width:670px;margin:13px 0 30px}.quiz{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.q{border-top:1px solid #d5d5d0;padding-top:15px}.q h3{font:700 11px Manrope;letter-spacing:1px;text-transform:uppercase;margin:0 0 13px}.choices{display:flex;gap:7px;flex-wrap:wrap}.choice{border:1px solid #c8c8c2;background:transparent;padding:9px 12px;font-size:11px}.choice[aria-pressed=true]{background:#111;color:#fff;border-color:#111}.builderactions{margin-top:26px;display:flex;gap:15px;align-items:center;flex-wrap:wrap}.result{margin-top:25px}.routinegrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.routinebox{background:#fff;border:1px solid #deded9;padding:20px}.routinebox h4{font:700 13px Manrope;margin:0 0 10px}.routinebox li{font-size:12px;padding:4px 0}.safety{background:#e7e7e2;padding:13px 16px;margin-top:12px;font-size:11px;color:#555}
+.cartlayout{display:grid;grid-template-columns:1.3fr .7fr;gap:30px}.cartrow{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:16px 0;border-bottom:1px solid var(--line);font-size:12px}.qty{display:flex;align-items:center;gap:9px}.qty button{width:27px;height:27px;border:1px solid #ccc;background:#fff}.summary{background:#f3f3f0;padding:23px;height:max-content}.summary h3{font:700 17px Manrope;margin:0 0 15px}.summaryline{display:flex;justify-content:space-between;font-size:12px;padding:8px 0}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:25px 0}.kpi{border:1px solid #ddd;padding:17px}.kpi b{font:600 27px Manrope;display:block}.kpi span{font-size:10px;color:#777}.log{border:1px solid #ddd;padding:13px;min-height:70px;font:11px/1.8 monospace;color:#666;overflow-wrap:anywhere}
+footer{background:#111;color:#eee;padding:38px 5%;font-size:11px}.foot{max-width:var(--max);margin:auto;display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}.disclaimer{max-width:760px;color:#bbb;line-height:1.8}.footlinks{display:flex;gap:16px;flex-wrap:wrap}
+.toast{position:fixed;bottom:20px;right:20px;background:#111;color:white;padding:13px 18px;font-size:12px;z-index:100;opacity:0;transform:translateY(10px);transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,1fr)}.kpis{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){header{height:auto;min-height:65px;flex-wrap:wrap;padding:13px 5%;gap:9px}.logo{font-size:23px}nav{order:2;width:100%;overflow:auto;gap:20px;padding:5px 0;white-space:nowrap}.hero{grid-template-columns:1fr;padding:38px 0 50px}.heroimage{order:-1;height:310px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.productimage{height:220px}.sectionhead{display:block}.sectionhead p{margin-top:12px}.quiz,.routinegrid,.cartlayout{grid-template-columns:1fr}.builder{padding:38px 5%}.kpis{grid-template-columns:repeat(2,1fr)}h1{letter-spacing:-3px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr 1fr;gap:9px}.cardbody{padding:12px}.productimage{height:185px}.card h3{font-size:14px}.search{width:100%}.filter{padding:7px 9px}}
+</style>
+</head>
+<body>
+<div class="announcement">Clinical formulations with integrity · US storefront concept · Prices shown in USD</div>
+<header>
+<a class="logo" href="#top">The Ordinary<span>CLINICAL FORMULATIONS WITH INTEGRITY</span></a>
+<nav><a href="#shop">Shop</a><a href="#routine">Build my routine</a><a href="#about">Our approach</a><a href="#cart" class="cartnav">Bag <span id="cartCount">0</span></a></nav>
+</header>
+<main class="wrap" id="top">
+<div class="hero">
+<div><div class="eyebrow">The Ordinary · United States</div><h1>Clinical formulations.<br><strong>Honest prices.</strong></h1><p>Explore ingredient-focused skincare, discover products by concern, and create a routine that fits your skin. Straightforward formulations, clear information.</p><a class="btn" href="#shop">Shop all products</a> <a class="btn outline" href="#routine">Build my routine</a></div>
+<div class="heroimage"><div class="bottles"><div class="bottle"></div><div class="bottle"></div><div class="bottle"></div></div><small>Ingredient-led skincare · Simple by design</small></div>
+</div>
+<section id="shop">
+<div class="sectionhead"><div><div class="eyebrow">01 / Shop formulations</div><h2>Find your formula.</h2></div><p>Browse a selection of real products listed on The Ordinary's US website. Prices are a reference snapshot and may change; use the official product links for current details.</p></div>
+<div class="filters"><div class="filterleft" id="filters"></div><input class="search" id="search" placeholder="Search products or ingredients…" aria-label="Search products"></div>
+<div class="grid" id="productGrid"></div>
+</section>
+<section id="routine">
+<div class="builder"><div class="eyebrow">02 / Personalised regimen</div><h2>Build your routine.</h2><p class="intro">Tell us about your skin type, concerns and experience. This educational routine assistant suggests a simple product order from the catalogue below. It is not a substitute for professional advice.</p>
+<div class="quiz">
+<div class="q"><h3>01 · What is your skin type?</h3><div class="choices" id="skinChoices"></div></div>
+<div class="q"><h3>02 · What is your main concern?</h3><div class="choices" id="concernChoices"></div></div>
+<div class="q"><h3>03 · Experience with active ingredients?</h3><div class="choices" id="experienceChoices"></div></div>
+<div class="q"><h3>04 · How many steps do you prefer?</h3><div class="choices" id="stepsChoices"></div></div>
+</div>
+<div class="builderactions"><button class="btn" id="buildBtn">Build my routine</button><span style="font-size:10px;color:#777">Choose one answer in each section.</span></div><div class="result" id="routineResult"></div>
+</div>
+</section>
+<section id="cart">
+<div class="sectionhead"><div><div class="eyebrow">03 / Your selection</div><h2>Your bag.</h2></div><p>This is a functional academic demo cart. Checkout is simulated; no payment or order is sent to The Ordinary.</p></div>
+<div class="cartlayout"><div><p id="cartStatus" aria-live="polite" style="font-size:11px;color:#777;min-height:18px"></p><div id="cartItems"></div></div><aside class="summary"><h3>Order summary</h3><div class="summaryline"><span>Subtotal</span><b id="subtotal">$0.00</b></div><div class="summaryline"><span>Shipping</span><span>Calculated at checkout</span></div><hr style="border:0;border-top:1px solid #ddd"><button class="btn" id="checkoutBtn" style="width:100%">Continue to checkout</button><p style="font-size:10px;color:#777;margin:13px 0 0">Demo only · No real transaction</p></aside></div>
+</section>
+<section id="about">
+<div class="eyebrow">04 / The approach</div><div class="sectionhead"><h2>Skincare, made clear.</h2><p>The Ordinary focuses on familiar ingredients, transparent communication and accessible formulations. This student-built page demonstrates a product discovery and routine-building journey.</p></div>
+<div class="kpis" id="kpis"></div><div class="eyebrow">Recent interaction events</div><div class="log" id="eventLog">Explore the catalogue to see session events.</div>
+</section>
+<section id="sources">
+<div class="eyebrow">05 / Official resources</div><div class="footlinks"><a href="https://theordinary.com/en-us" target="_blank" rel="noopener">Official US homepage ↗</a><a href="https://theordinary.com/en-us/category/skincare/skincare-products" target="_blank" rel="noopener">Official product catalogue ↗</a><a href="https://theordinary.com/en-us/skincare-regimen-builder.html" target="_blank" rel="noopener">Official regimen builder ↗</a><a href="https://deciem.com/pages/who-is-deciem" target="_blank" rel="noopener">About DECIEM ↗</a></div>
+</section>
+</main>
+<footer><div class="foot"><div><div class="logo" style="color:white">The Ordinary</div><div style="font-size:9px;letter-spacing:2px;margin-top:8px">CLINICAL FORMULATIONS WITH INTEGRITY</div></div><div class="disclaimer">Academic project / independent educational website concept. This site is not affiliated with, endorsed by or operated by The Ordinary or DECIEM. The Ordinary is part of DECIEM, which was founded and is headquartered in Canada; this page uses the brand's United States storefront and USD product references. Product names and trademarks belong to their respective owner. Product range and prices may change; official links are provided for current information. Routine suggestions are simplified educational guidance, not medical advice. Patch test new products and follow official usage instructions.</div></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+const PRODUCTS = [{"id": "ha", "name": "Hyaluronic Acid 2% + B5 (with Ceramides)", "step": "Treat · Serum", "size": "30 ml", "price": 9.9, "concerns": ["Dehydration", "Dryness", "Barrier support"], "skin": "All skin types", "desc": "A second-generation hyaluronic acid serum formulated for instant and long-lasting hydration.", "ingredients": "Hyaluronic acid, ceramides, pro-vitamin B5", "use": "Apply a few drops to the face in the morning and evening after cleansing and before heavier creams.", "url": "https://theordinary.com/en-us/hyaluronic-acid-2-b5-serum-with-ceramides-100637.html"}, {"id": "nia", "name": "Niacinamide 10% + Zinc 1%", "step": "Treat · Serum", "size": "30 ml", "price": 6.0, "concerns": ["Visible shine", "Congestion", "Uneven texture", "Dullness"], "skin": "All skin types", "desc": "A water-based serum designed to smooth, brighten and support blemish-prone skin.", "ingredients": "Niacinamide, Zinc PCA", "use": "Apply a few drops to the face in the morning and evening before heavier creams. Patch test first.", "url": "https://theordinary.com/en-us/niacinamide-10-zinc-1-serum-100436.html"}, {"id": "nmf", "name": "Natural Moisturizing Factors + HA", "step": "Seal · Moisturizer", "size": "100 ml", "price": 6.7, "concerns": ["Dryness", "Barrier support", "Dehydration"], "skin": "All skin types", "desc": "A surface hydrator that helps support the skin's natural moisture barrier.", "ingredients": "Natural moisturizing factors, hyaluronic acid", "use": "Apply after water-based serums as the final moisturising step in the morning and evening.", "url": "https://theordinary.com/en-us/natural-moisturizing-factors-ha-moisturizer-100435.html"}, {"id": "squalane", "name": "Squalane Cleanser", "step": "Prep · Cleanser", "size": "50 ml", "price": 10.5, "concerns": ["Cleansing", "Dryness"], "skin": "All skin types", "desc": "A gentle balm cleanser that removes makeup, dirt and impurities while helping maintain hydration.", "ingredients": "Squalane, sucrose stearate, sucrose laurate", "use": "Massage onto dry skin, warm between hands until it becomes an oil-like texture, then rinse with warm water.", "url": "https://theordinary.com/en-us/squalane-face-cleanser-769915234206.html"}, {"id": "glycolic", "name": "Glycolic Acid 7% Exfoliating Toner", "step": "Prep · Exfoliant", "size": "100 ml", "price": 9.0, "concerns": ["Textural irregularities", "Dullness", "Uneven skin tone"], "skin": "All skin types; avoid sensitive or compromised skin", "desc": "An exfoliating toner formulated to smooth skin texture, even tone and enhance luminosity.", "ingredients": "Glycolic acid", "use": "Use in the evening. Avoid the eye area and do not combine with other direct acids in the same routine. Use sun protection.", "url": "https://theordinary.com/en-us/glycolic-acid-7-exfoliating-toner-100418.html"}, {"id": "caffeine", "name": "Caffeine Solution 5% + EGCG", "step": "Treat · Eye serum", "size": "30 ml", "price": 9.2, "concerns": ["Dark circles", "Puffiness"], "skin": "All skin types", "desc": "A lightweight eye serum targeting the look of dark circles and puffiness.", "ingredients": "Caffeine, EGCG", "use": "Apply a small amount to the eye contour in the morning and evening.", "url": "https://theordinary.com/en-us/category/skincare/skincare-products"}, {"id": "azelaic", "name": "Azelaic Acid Suspension 10%", "step": "Treat · Treatment", "size": "30 ml", "price": 12.2, "concerns": ["Uneven skin tone", "Textural irregularities", "Dullness"], "skin": "All skin types", "desc": "A multi-functional brightening formula that helps improve the look of uneven tone and texture.", "ingredients": "Azelaic acid", "use": "Apply a small amount to the face in the morning or evening after water-based serums. Use sun protection during the day.", "url": "https://theordinary.com/en-us/category/skincare/skincare-products"}, {"id": "salicylic", "name": "Salicylic Acid 2% Solution", "step": "Treat · Treatment", "size": "30 ml", "price": 6.7, "concerns": ["Congestion", "Visible pores", "Blemishes"], "skin": "Blemish-prone skin", "desc": "A water-based exfoliating serum designed to target blemishes and the look of congested pores.", "ingredients": "Salicylic acid", "use": "Apply to affected areas as directed and tolerated. Avoid combining with other strong exfoliating actives in the same routine.", "url": "https://theordinary.com/en-us/category/skincare/skincare-products"}, {"id": "glucoside", "name": "Glucoside Foaming Cleanser", "step": "Prep · Cleanser", "size": "150 ml", "price": 6.6, "concerns": ["Cleansing", "Skin clarity"], "skin": "All skin types", "desc": "A gentle foaming cleanser that removes impurities and helps improve the look of skin clarity.", "ingredients": "Glucoside-based surfactants", "use": "Massage onto wet skin and rinse thoroughly. Use morning and evening.", "url": "https://theordinary.com/en-us/category/skincare/facial-cleansers"}, {"id": "peptide", "name": "Multi-Peptide + Copper Peptides 1% Serum", "step": "Treat · Serum", "size": "30 ml", "price": 32.0, "concerns": ["Signs of aging", "Texture", "Firmness"], "skin": "All skin types", "desc": "A multi-technology serum designed to target multiple signs of aging.", "ingredients": "Copper peptides, peptide technologies", "use": "Apply a few drops to the face. Follow the brand's regimen conflicts guidance when combining with other actives.", "url": "https://theordinary.com/en-us/category/skincare/skincare-products"}, {"id": "multiha", "name": "Multi-Peptide + HA Serum", "step": "Treat · Serum", "size": "30 ml", "price": 19.9, "concerns": ["Early signs of aging", "Hydration", "Fine lines"], "skin": "All skin types", "desc": "A peptide serum formulated to target early signs of aging and support smoother-looking skin.", "ingredients": "Multiple peptide technologies, hyaluronic acid", "use": "Apply a few drops to the face in the morning and evening before creams.", "url": "https://theordinary.com/en-us/category/skincare/skincare-products"}, {"id": "glycolipid", "name": "Glycolipid Cream Cleanser", "step": "Prep · Cleanser", "size": "150 ml", "price": 6.6, "concerns": ["Cleansing", "Dryness"], "skin": "All skin types", "desc": "A gentle cream cleanser that removes impurities and makeup.", "ingredients": "Glycolipids", "use": "Massage onto damp skin and rinse thoroughly.", "url": "https://theordinary.com/en-us/category/skincare/facial-cleansers"}];
+const $=id=>document.getElementById(id);
+const money=n=>"$"+n.toFixed(2);
+let cart=JSON.parse(localStorage.getItem("ordinary-demo-cart")||"{}");
+let viewed=new Set(),events=[],quizStarted=false,routineBuilt=0,routineToCart=0,checkouts=0,purchases=0,revenue=0;
+let answers={skin:"",concern:"",experience:"",steps:""};
+const categories=["All","Cleanser","Serum","Moisturizer","Exfoliant","Treatment","Eye serum"];
+let activeFilter="All";
+function logEvent(name,detail=""){events.unshift(name+(detail?" · "+detail:""));events=events.slice(0,7);$("eventLog").innerHTML=events.map(e=>"• "+e).join("<br>");renderKPIs()}
+function toast(msg){const t=$("toast");t.textContent=msg;t.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove("show"),2100)}
+function categoryOf(p){return p.step.split("·")[1].trim()}
+function renderFilters(){$("filters").innerHTML=categories.map(c=>`<button class="filter ${activeFilter===c?"active":""}" data-filter="${c}">${c}</button>`).join("")}
+function renderProducts(){
+ const q=$("search").value.trim().toLowerCase();
+ const shown=PRODUCTS.filter(p=>(activeFilter==="All"||categoryOf(p)===activeFilter)&&(!q||(p.name+" "+p.desc+" "+p.ingredients+" "+p.concerns.join(" ")).toLowerCase().includes(q)));
+ $("productGrid").innerHTML=shown.map((p,i)=>`<article class="card"><div class="productimage"><div class="pack ${["squalane","nmf","glycolipid"].includes(p.id)?"tube":p.id==="nmf"?"jar":""}"></div></div><div class="cardbody"><div class="step">${p.step} · ${p.size}</div><h3>${p.name}</h3><p>${p.desc}</p><div class="meta">Key ingredients: ${p.ingredients}<br>Suited for: ${p.skin}</div><div class="price">${money(p.price)} USD</div><div class="actions"><button data-action="details" data-id="${p.id}">Details</button><a href="${p.url}" target="_blank" rel="noopener">Official page ↗</a><button class="add" data-action="add" data-id="${p.id}">Add to bag</button></div><div class="productdetail" id="detail-${p.id}" hidden style="font-size:10px;color:#666;padding-top:12px"><b>How to use</b><br>${p.use}</div></div></article>`).join("")||'<p>No products match your search.</p>';
+}
+function saveCart(){localStorage.setItem("ordinary-demo-cart",JSON.stringify(cart))}
+function add(id,source="catalogue"){const p=PRODUCTS.find(x=>x.id===id);if(!p)return;cart[id]=(cart[id]||0)+1;saveCart();renderCart();logEvent("add_to_cart",p.name+" / "+source);$("cartStatus").textContent=p.name+" added to your bag.";toast("Added to bag: "+p.name)}
+function qty(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];saveCart();renderCart();logEvent("cart_update",PRODUCTS.find(x=>x.id===id).name)}
+function renderCart(){
+ const entries=Object.entries(cart).filter(([id,n])=>n>0);$("cartCount").textContent=entries.reduce((s,[id,n])=>s+n,0);
+ let total=0;
+ $("cartItems").innerHTML=entries.length?entries.map(([id,n])=>{const p=PRODUCTS.find(x=>x.id===id);if(!p)return "";total+=p.price*n;return `<div class="cartrow"><div><b>${p.name}</b><div style="color:#777;font-size:10px">${money(p.price)} each</div></div><div class="qty"><button data-action="minus" data-id="${id}" aria-label="Decrease quantity">−</button><span>${n}</span><button data-action="plus" data-id="${id}" aria-label="Increase quantity">+</button><b>${money(p.price*n)}</b></div></div>`}).join(""):'<p style="font-size:12px;color:#777">Your bag is empty. Add a product to get started.</p>';
+ $("subtotal").textContent=money(total);$("checkoutBtn").disabled=!entries.length;$("checkoutBtn").style.opacity=entries.length?1:.5;
+}
+const groups={skin:["Balanced","Dry","Oily","Combination","Sensitive"],concern:["Dehydration","Visible shine","Congestion","Uneven skin tone","Dullness","Dryness","Dark circles","Texture"],experience:["Beginner","Intermediate","Advanced"],steps:["Simple (3)","Essentials (4–5)"]};
+function renderChoices(){
+ for(const [key,values] of Object.entries(groups)){const target=key==="skin"?"skinChoices":key==="concern"?"concernChoices":key==="experience"?"experienceChoices":"stepsChoices";$(target).innerHTML=values.map(v=>`<button class="choice" data-action="answer" data-key="${key}" data-value="${v}" aria-pressed="${answers[key]===v}">${v}</button>`).join("")}
+}
+function choose(key,value){if(!quizStarted){quizStarted=true;logEvent("quiz_start")}answers[key]=value;renderChoices()}
+function buildRoutine(){
+ if(Object.values(answers).some(x=>!x)){toast("Please complete all four questions.");return}
+ routineBuilt++;logEvent("quiz_complete",answers.skin+" / "+answers.concern);
+ let ids=["squalane"],actives=[];
+ const concern=answers.concern;
+ if(["Dehydration","Dryness"].includes(concern))actives.push("ha");
+ if(["Visible shine","Congestion"].includes(concern))actives.push("nia","salicylic");
+ if(["Uneven skin tone","Dullness"].includes(concern))actives.push("azelaic");
+ if(concern==="Texture")actives.push("glycolic");
+ if(concern==="Dark circles")actives.push("caffeine");
+ if(!actives.length)actives.push("ha");
+ if(answers.skin==="Sensitive"||answers.experience==="Beginner")actives=actives.filter(id=>!["glycolic","salicylic"].includes(id)).slice(0,1);
+ else actives=actives.slice(0,answers.steps.startsWith("Simple")?1:2);
+ ids.push(...actives,"nmf");
+ const unique=[...new Set(ids)];
+ const list=unique.map(id=>PRODUCTS.find(p=>p.id===id)).filter(Boolean);
+ const li=list.map(p=>`<li><b>${p.name}</b> — ${p.step}</li>`).join("");
+ const caution=(answers.skin==="Sensitive"||answers.experience==="Beginner")?"Start with the cleanser and moisturiser, then introduce one treatment slowly after a patch test.":"Introduce one new active at a time and follow its product directions. Avoid layering multiple exfoliating acids in one routine.";
+ $("routineResult").innerHTML=`<div class="routinegrid"><div class="routinebox"><h4>Morning / daily order</h4><ol>${li}</ol></div><div class="routinebox"><h4>Evening / treatment order</h4><ol>${li}</ol></div></div><div class="safety">${caution} Use a broad-spectrum sunscreen during the day. Sunscreen is not included in this selected catalogue. For product conflicts and full regimen guidance, consult <a href="https://theordinary.com/en-us/skincare-regimen-builder.html" target="_blank" rel="noopener"><u>The Ordinary's official regimen builder</u></a>.</div><button class="btn" id="addRoutineBtn" style="margin-top:14px">Add routine to bag</button>`;
+ $("addRoutineBtn").addEventListener("click",()=>{unique.forEach(id=>{cart[id]=(cart[id]||0)+1});saveCart();renderCart();routineToCart++;logEvent("routine_to_cart",unique.length+" products");toast("Routine added to your bag")});
+}
+function checkout(){
+ if(!Object.keys(cart).length)return;
+ checkouts++;logEvent("begin_checkout");
+ const total=Object.entries(cart).reduce((s,[id,n])=>s+(PRODUCTS.find(p=>p.id===id)?.price||0)*n,0);
+ if(confirm("Demo checkout only. Your illustrative order total is "+money(total)+". No payment will be taken. Complete this demo order?")){
+ purchases++;revenue+=total;cart={};saveCart();renderCart();logEvent("purchase",money(total)+" demo order");toast("Demo order completed — no payment taken.");
+ }
+}
+function renderKPIs(){
+ const cartCount=Object.values(cart).reduce((s,n)=>s+n,0);
+ const data=[[viewed.size,"Product detail views"],[cartCount,"Items in bag"],[routineBuilt,"Routines built"],[checkouts,"Checkout starts"],[purchases?money(revenue/purchases):"—","Demo average order value"]];
+ $("kpis").innerHTML=data.map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join("");
+}
+document.addEventListener("click",e=>{
+ const b=e.target.closest("[data-action]");if(b){const {action,id,key,value}=b.dataset;
+ if(action==="add")add(id);if(action==="minus")qty(id,-1);if(action==="plus")qty(id,1);
+ if(action==="details"){const el=$("detail-"+id);el.hidden=!el.hidden;if(!el.hidden&&!viewed.has(id)){viewed.add(id);logEvent("view_item",PRODUCTS.find(p=>p.id===id).name)}}
+ if(action==="answer")choose(key,value);
+ }
+ const f=e.target.closest("[data-filter]");if(f){activeFilter=f.dataset.filter;renderFilters();renderProducts()}
+});
+$("search").addEventListener("input",renderProducts);
+$("buildBtn").addEventListener("click",buildRoutine);
+$("checkoutBtn").addEventListener("click",checkout);
+renderFilters();renderProducts();renderChoices();renderCart();renderKPIs();
+</script>
+</body></html>
